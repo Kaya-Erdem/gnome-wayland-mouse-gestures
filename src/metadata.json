@@ -1,0 +1,14 @@
+{
+  "uuid": "mouse-gestures@erdemkaya.github.io",
+  "name": "Wayland Right-Click Mouse Gestures",
+  "description": "Navigate Back and Forward in web browsers and GNOME Files (Nautilus) by holding right-click and dragging left or right, without interfering with CAD or 3D apps.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "url": "https://github.com/erdemkaya/gnome-wayland-mouse-gestures",
+  "version": 1
+}
