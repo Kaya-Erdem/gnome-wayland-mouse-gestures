@@ -15,7 +15,7 @@ Lightweight, zero-dependency **GNOME Shell (46–50) Wayland** extension that br
 ## Installation / Kurulum
 
 ```bash
-git clone https://github.com/erdemkaya/gnome-wayland-mouse-gestures.git
+git clone https://github.com/Kaya-Erdem/gnome-wayland-mouse-gestures.git
 cd gnome-wayland-mouse-gestures
 chmod +x install.sh
 ./install.sh
